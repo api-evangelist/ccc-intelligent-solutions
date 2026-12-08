@@ -66,7 +66,7 @@
 
 CCC Intelligent Solutions (CCCIS, NASDAQ CCCS) is a Chicago-headquartered cloud software company that sits between US property and casualty insurance carriers and the auto claims economy. Its IX Cloud platform and CCC ONE estimating products run auto physical damage estimating, total-loss valuation, reinspection, subrogation, first- and third-party casualty medical bill review, parts procurement, and claim payments across tens of thousands of insurers, collision repair facilities, automakers, parts suppliers and lenders. CCC is a claims-technology intermediary rather than a risk carrier, and it is one of the software layers that accumulated value in a US market with no federal insurance regulator and no open-insurance mandate. Its API posture is honest to that seam and is entirely partner-gated - there is no public, self-serve developer portal, no downloadable OpenAPI, and no public API reference. The production gateway at api.cccis.com is live but answers unauthenticated calls with an OAuth 2.0 bearer token fault, portal access runs through an Okta-hosted OAuth 2.0 authorization-code flow at auth.cccis.com, and the one named public API product - CCC Secure Share - publishes only a marketing developer page whose documentation, samples and dashboard require registration, CCC approval and active CIECA membership. CCC's data-standards posture is CIECA (BMS/EMS) rather than ACORD. The only machine-readable surfaces CCC serves anonymously are the Okta OpenID Connect discovery documents at auth.cccis.com and an llms.txt at www.cccis.com that maps the marketing and policy site but names no API.
 
-**Areas:** Insurance · United States · Property and Casualty · Claims · Auto Physical Damage · Collision Repair · Insurtech · Claims Technology · CIECA · Authentication
+**Areas:** Insurance · United States · Property and Casualty · Claims · Auto Physical Damage · Collision Repair · Insurtech · Claims Technology · CIECA · OAuth · Authentication
 
 ## CCC Intelligent Solutions on APIs.io
 
@@ -86,15 +86,15 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ccc Intelligent Solutions Authentication](https://apis.io/security/ccc-intelligent-solutions/ccc-intelligent-solutions-authentication/)
-- [Ccc Intelligent Solutions Domain Security](https://apis.io/security/ccc-intelligent-solutions/ccc-intelligent-solutions-domain-security/)
-- [Ccc Intelligent Solutions Trust Center](https://apis.io/security/ccc-intelligent-solutions/ccc-intelligent-solutions-trust-center/)
+- [CCC Intelligent Solutions Authentication](https://apis.io/security/ccc-intelligent-solutions/ccc-intelligent-solutions-authentication/)
+- [CCC Intelligent Solutions Domain Security](https://apis.io/security/ccc-intelligent-solutions/ccc-intelligent-solutions-domain-security/)
+- [CCC Intelligent Solutions Trust Center](https://apis.io/security/ccc-intelligent-solutions/ccc-intelligent-solutions-trust-center/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Ccc Intelligent Solutions Scopes](https://apis.io/scopes/ccc-intelligent-solutions/ccc-intelligent-solutions-scopes/)
+- [CCC Intelligent Solutions Scopes](https://apis.io/scopes/ccc-intelligent-solutions/ccc-intelligent-solutions-scopes/)
 
 ## Where to find this API
 
@@ -115,18 +115,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 30.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 21.1 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 42.1 |
+| Access clarity | 55.3 |
 
-**Agent readiness 18.0** — agent-aware
+**Agent readiness 18.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -149,6 +149,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 41.2** — Insurance
 
